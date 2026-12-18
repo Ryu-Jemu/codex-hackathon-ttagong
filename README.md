@@ -1,87 +1,43 @@
-<div align="center">
-  <img src="public/ttagong-mark.svg" width="72" height="72" alt="">
-  <h1>따공</h1>
-  <p><strong>어제 읽은 친절을 오늘 우리 동네에 한 번 더.</strong></p>
-  <p>대가 없이 오간 작은 친절을 이야기로 남기고, 온기지도에서 우리 동네 소식을 다시 찾아 읽는 웹앱입니다.</p>
-  <p><a href="https://daily-warming.vercel.app/">해커톤 시연 보기</a> · <a href="#화면-둘러보기">화면 둘러보기</a> · <a href="#빠른-시작">빠른 시작</a></p>
-</div>
+# codex-hackathon-ttagong
 
-**Codex Community Hackathon – Seoul 출품작** · 2026년 11월 27일 · **제작 시간 2시간 30분**(14:00–16:30 KST). [행사 안내](https://luma.com/p8l79x8m) · [1분 발표 대본](docs/pitch.md)
+> Codex 해커톤 · 동네 친절 이야기 공유 및 행정구역 인구 환산 온기지도
 
-## 우산을 조금 기울여 준 사람
-
-노래를 들으며 따뜻한 이야기를 접한 날, 마음이 편안해지고 사람들에게 정이 갔습니다. 우리 동네에서도 누군가는 우산을 기울여 주거나 무거운 짐을 함께 들어 줍니다. 그런 일은 감사 인사 한마디와 함께 지나가기 쉽습니다. 마음이 지치는 날에도, 같은 골목에서 오간 친절을 다시 찾아 읽을 곳을 만들고 싶었습니다.
-
-따공의 예시 이야기에서 지우는 비 오는 날 이웃과 정류장까지 우산을 함께 쓴 일을 남깁니다. 예시 댓글에서 소담은 “저도 비 오는 날 우산을 조금 기울여 볼게요.”라고 적습니다. 한 사람이 고마웠던 일을 남겨 두면, 다른 이웃은 내일 해 볼 작은 친절을 발견할 수 있습니다.
-
-> 혼자 뿌듯함을 느끼지 말고 나누세요~
-
-## 화면 둘러보기
-
-1. **홈에서 우산 이야기 열기.** 최신·인기 소식에서 본문과 예시 응원 댓글을 읽습니다.
-2. **지도에서 우리 동네 찾기.** 홈에서 아래로 스크롤해 16개 광역 지역의 예시 94편을 둘러보고, 다시 읽고 싶은 곳을 관심 지역으로 저장합니다.
-3. **오늘 들을 노래 고르기.** 선곡의 이유를 읽고 곡별 LP 색과 라벨을 꾸며 봅니다. 곡은 공식 영상 링크에서 들을 수 있습니다.
-
-| 오늘의 이웃 소식 | 행정구역 온기지도 |
-| :---: | :---: |
-| <a href="docs/screenshots/home.webp"><img src="docs/screenshots/home.webp" width="228" alt="따공 홈의 이웃 소식 목록과 책방 앞에서 함께 일하는 이웃"></a> | <a href="docs/screenshots/warmth-map.webp"><img src="docs/screenshots/warmth-map.webp" width="228" alt="최근 7일의 지역 이야기 포인트를 주민등록 인구 10만 명당으로 환산해 개나리색으로 보여 주는 지도"></a> |
-| **우산 이야기** | **내 프로필과 기록** |
-| <a href="docs/screenshots/story.webp"><img src="docs/screenshots/story.webp" width="228" alt="우산을 같이 쓴 이야기 본문과 소담의 예시 응원 댓글"></a> | <a href="docs/screenshots/profile.webp"><img src="docs/screenshots/profile.webp" width="228" alt="따공 아이콘을 쓰는 시연 프로필과 활동 수치"></a> |
-| **이웃의 선곡** | **LP 꾸미기** |
-| <a href="docs/screenshots/music.webp"><img src="docs/screenshots/music.webp" width="228" alt="추천곡 검색과 곡을 추천한 이유가 보이는 노래 추천 화면"></a> | <a href="docs/screenshots/vinyl-editor.webp"><img src="docs/screenshots/vinyl-editor.webp" width="228" alt="LP의 색과 라벨을 직접 바꾸는 미리보기 화면"></a> |
-
-*이 저장소의 공개판을 모바일 화면 크기로 실행해 촬영했습니다. 이미지를 누르면 크게 볼 수 있습니다.*
-
-온기지도는 최근 7일의 지역 이야기 포인트를 주민등록 인구 10만 명당으로 환산해 보여 줍니다. 첫 파일럿에서는 첫 열람 다음 날부터 7일 안에 같은 지역의 글을 다시 읽은 비율과, 글을 읽은 뒤 실제로 해 본 작은 친절이 있었는지를 확인하려고 합니다.
-
-## 어떻게 만들었나요
-
-Codex 세션 8개가 기획 검토, 구현, 문서, 시연과 독립 감사를 나눠 진행했습니다. Git 작업 사본을 분리하고 공유 메시지에 요청과 처리 상태를 남겼습니다. 통합본은 iPhone 시뮬레이터 Safari와 공개 Vercel 주소에서 비교했습니다. [역할 분담과 작업 기록](docs/development.md) · [문제 해결과 수정 커밋](docs/troubleshooting.md)
+- **수행 시기 / 형태**: `2026.11` · Codex Community Hackathon Seoul 출품작 (2시간 30분 제한 빌드 · [라이브 시연](https://daily-warming.vercel.app/))
+- **핵심 스택**: `React` · `TypeScript` · `Vite`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/architecture-dark.png">
-  <img src="docs/diagrams/architecture.png" alt="Vite 정적 빌드를 보는 공개 시연과, Vite 개발 서버가 Codex CLI에 게시 심사를 요청하는 로컬 시연의 흐름">
+  <img src="docs/diagrams/architecture.png" alt="따공 공개 정적 빌드 및 로컬 Codex CLI 게시 심사 아키텍처">
 </picture>
 
-React와 TypeScript로 화면을 만들고 Vite로 빌드합니다. **공개 시연**에서는 예시 이야기·알림·대화를 읽고 관심 지역과 LP 디자인을 브라우저에 저장합니다. **로컬 시연**에서는 게시 심사와 좋아요, 예시 대화 답장을 체험합니다. 승인된 이야기 한 편은 해당 지역에 1P를 더합니다. [아키텍처 상세](docs/architecture.md)
+## 핵심 기능
+- **주민등록 인구 환산 행정구역 온기지도**: 16개 시·도 실제 행정경계 타일 위 최근 7일 친절 이야기 포인트를 인구 10만 명당 수치로 환산·시각화 및 관심 지역 저장
+- **로컬 Codex CLI 연동 게시 심사**: 새 이야기·선곡 작성 시 로컬 개발 서버(`dev/moderate.ts`)가 Codex CLI로 게시 기준 심사를 수행하고 승인 시 지역 포인트(`+1P`)·배지 반영
+- **이웃 선곡 및 커스텀 LP 편집기**: 추천 사유 탐색 및 브라우저 저장소 기반 LP 색상·라벨 커스터마이징
 
-## 빠른 시작
+| 홈 소식 | 행정구역 온기지도 | 이야기 상세 | 프로필·배지 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/home.webp" width="180" alt="홈 화면"> | <img src="docs/screenshots/warmth-map.webp" width="180" alt="온기지도"> | <img src="docs/screenshots/story.webp" width="180" alt="이야기 상세"> | <img src="docs/screenshots/profile.webp" width="180" alt="프로필"> |
 
-Node.js 22.18 이상과 npm이 필요합니다. 아래 명령을 실행한 뒤 브라우저에서 `http://127.0.0.1:4173`을 엽니다. 기본 탐색은 API 키 없이 시작할 수 있습니다.
+## 핵심 트러블슈팅 및 검증
+- **인구 규모 편차로 인한 수도권 지도 색상 쏠림 해소**
+  - **원인**: 단순 누적 건수 표시 시 인구 밀집 지역만 강조되어 지역 간 활동 밀도 비교가 왜곡되는 문제 확인
+  - **해결**: 행정안전부 주민등록 인구통계 기준 인구 10만 명당 환산 지표를 도입하고 타일 무결성 검사(`scripts/krmap-tiles.py --check`) 추가
+- **8개 병렬 에이전트 세션 통합 충돌 및 모바일 뷰포트 정합성 검증**
+  - **해결**: Git worktree 격리 및 공유 메시지 보드로 계약을 고정하고, iPhone 시뮬레이터 Safari와 Vercel 정적 배포본 교차 검증으로 공개(읽기 전용)·로컬(심사 활성) 이중 모드 분리 ([트러블슈팅 기록](docs/troubleshooting.md))
 
+## 빠른 실행
 ```bash
-git clone https://github.com/Ryu-Jemu/ttagong-codex-hacathon.git
-cd ttagong-codex-hacathon
 npm ci
-npm run build
-npm run preview
-```
-
-<details>
-<summary>로컬 게시 심사와 소스 검증</summary>
-
-Codex CLI를 설치하고 로그인 상태를 확인한 뒤 개발 서버를 시작합니다. `http://127.0.0.1:5173`의 **글쓰기 → 게시 심사 요청**에서 합성 문장을 사용해 보세요. 심사 요청 시 제목과 본문이 로그인된 Codex CLI로 전달됩니다.
-
-```bash
-codex login status
-npm run dev
-```
-
-```bash
 npm test
-npm run build
-python3 scripts/krmap-tiles.py --check
+npm run build && npm run preview
 ```
 
-| 경로 | 역할 |
-| --- | --- |
-| `src/ui/` | 화면과 탐색 |
-| `src/core/` | 합성 예시, 게시 심사 계약, 브라우저 상태 |
-| `src/regions/` | 지역 경계와 포인트 계산 |
-| `dev/moderate.ts` | 로컬 Codex CLI 연결 |
-
-</details>
-
-## 라이선스와 출처
-
-자체 코드와 문서는 MIT 라이선스를 따릅니다. 이야기와 대화는 합성 예시입니다. 지도 경계와 Pretendard의 사용 조건과 출처는 NOTICE에 기록했습니다. [MIT 라이선스](LICENSE) · [자료 출처](NOTICE.md) · [기여자](AUTHORS.md) · [기여하기](CONTRIBUTING.md)
+## 디렉터리 구조
+```text
+├── src/ui/         # 모바일 우선 화면 및 인터랙션 컴포넌트
+├── src/core/       # 게시 심사 계약·배지 규칙·브라우저 상태 관리
+├── src/regions/    # 행정경계 지도 타일 및 인구 환산 포인트 계산
+├── dev/moderate.ts # 로컬 Codex CLI 심사 브리지
+└── docs/           # 아키텍처·개발 분담·트러블슈팅 문서 ([MIT](LICENSE) · [출처](NOTICE.md))
+```
